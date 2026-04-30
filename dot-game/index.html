@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dots and Boxes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="panel">
+      <div>
+        <p class="eyebrow">Dots and Boxes</p>
+        <h1>Simple Two-Player Game</h1>
+        <p class="subtitle">Click between neighboring dots to draw a line. Complete a box to claim it and keep your turn.</p>
+      </div>
+
+      <div class="scoreboard" aria-live="polite">
+        <div class="score-card player-one">
+          <span class="label">Player 1</span>
+          <strong id="player1Score">0</strong>
+        </div>
+        <div class="score-card player-two">
+          <span class="label">Player 2</span>
+          <strong id="player2Score">0</strong>
+        </div>
+      </div>
+
+      <div class="turn-bar">
+        <span>Current player</span>
+        <strong id="currentPlayerLabel">Player 1</strong>
+      </div>
+
+      <button id="restartButton" class="restart-button" type="button">Restart Game</button>
+
+      <p id="message" class="message">Player 1 starts.</p>
+      <p id="winner" class="winner" aria-live="polite"></p>
+    </section>
+
+    <section class="board-wrap" aria-label="Dots and Boxes board">
+      <div id="board" class="board" role="grid" aria-label="Game board"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
